@@ -1,0 +1,14 @@
+{
+  "name": "checkpoint-advanced-algorithms--minimum-spanning-trees",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "dennis mbithi",
+  "license": "ISC",
+  "type": "commonjs"
+}
